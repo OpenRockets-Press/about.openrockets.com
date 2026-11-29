@@ -132,7 +132,7 @@ jobs:
           git config user.name 'NekshaDeSilva'
           git config user.email 'rohandesilvahotmail@gmail.com'
           git rm .letterhead-source.jpg .github/workflows/build-letterhead.yml
-          git rm -r tmp/letterhead-fix
+          git rm -r tmp/letterhead-fix tmp/letterhead-fix2
           rm -f .letterhead-source.webp
           git add public/internal-only/letterhead documents/openrockets-letterhead.md
           git commit -m 'Fix OpenRockets letterhead ribbon files'
