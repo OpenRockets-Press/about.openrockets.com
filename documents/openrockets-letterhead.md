@@ -1,14 +1,15 @@
 [interns-only]
 # OpenRockets Letterhead
 
-Blank OpenRockets letterhead for printing and handwriting. The letterhead artwork is flattened so the header is not separately editable.
+Official blank OpenRockets letterhead for printing and handwriting. The torn ribbon/banner below is the letterhead. It is flattened into the downloadable files so the artwork is not separately editable.
 
-![OpenRockets blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+![OpenRockets letterhead ribbon](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-preview.png)
 
 ## Downloads
 
 - [DOCX - protected blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.docx)
 - [PDF - print-ready blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.pdf)
-- [PNG - blank letterhead image](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+- [PNG - full US Letter blank sheet](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+- [PNG - letterhead ribbon preview](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-preview.png)
 
-The page size is US Letter (8.5 x 11 inches).
+Page size: US Letter (8.5 x 11 inches).
