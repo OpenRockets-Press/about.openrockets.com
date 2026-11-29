@@ -4,7 +4,7 @@ on:
   push:
     branches: [fix/letterhead-ribbon-2026-11-29]
     paths:
-      - '.letterhead-source.webp'
+      - 'tmp/letterhead-fix/**'
       - '.github/workflows/build-letterhead.yml'
 
 permissions:
@@ -25,6 +25,7 @@ jobs:
       - name: Build letterhead ribbon files
         shell: bash
         run: |
+          cat tmp/letterhead-fix/source.b64.* | tr -d '\n\r ' | base64 -d > .letterhead-source.webp
           python <<'PY'
           from PIL import Image
           from reportlab.pdfgen import canvas
@@ -130,7 +131,9 @@ jobs:
           set -euo pipefail
           git config user.name 'NekshaDeSilva'
           git config user.email 'rohandesilvahotmail@gmail.com'
-          git rm .letterhead-source.jpg .letterhead-source.webp .github/workflows/build-letterhead.yml
+          git rm .letterhead-source.jpg .github/workflows/build-letterhead.yml
+          git rm -r tmp/letterhead-fix
+          rm -f .letterhead-source.webp
           git add public/internal-only/letterhead documents/openrockets-letterhead.md
           git commit -m 'Fix OpenRockets letterhead ribbon files'
           git push origin HEAD:fix/letterhead-ribbon-2026-11-29
