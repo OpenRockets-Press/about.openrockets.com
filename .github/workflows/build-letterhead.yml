@@ -4,7 +4,7 @@ on:
   push:
     branches: [fix/letterhead-ribbon-2026-11-29]
     paths:
-      - '.letterhead-source.jpg'
+      - '.letterhead-source.webp'
       - '.github/workflows/build-letterhead.yml'
 
 permissions:
@@ -40,7 +40,7 @@ jobs:
           os.makedirs(out,exist_ok=True)
 
           # This source is the actual top torn/ribbon letterhead, not a full blank sheet.
-          src=Image.open('.letterhead-source.jpg').convert('RGB')
+          src=Image.open('.letterhead-source.webp').convert('RGB')
           header=src.resize((2550,1042),Image.Resampling.LANCZOS)
 
           preview=f'{out}/openrockets-letterhead-preview.png'
@@ -130,7 +130,7 @@ jobs:
           set -euo pipefail
           git config user.name 'NekshaDeSilva'
           git config user.email 'rohandesilvahotmail@gmail.com'
-          git rm .letterhead-source.jpg .github/workflows/build-letterhead.yml
+          git rm .letterhead-source.jpg .letterhead-source.webp .github/workflows/build-letterhead.yml
           git add public/internal-only/letterhead documents/openrockets-letterhead.md
           git commit -m 'Fix OpenRockets letterhead ribbon files'
           git push origin HEAD:fix/letterhead-ribbon-2026-11-29
