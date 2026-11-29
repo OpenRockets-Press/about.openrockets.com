@@ -1,4 +1,5 @@
 name: Build OpenRockets letterhead files
+# one-shot letterhead builder
 
 on:
   push:
