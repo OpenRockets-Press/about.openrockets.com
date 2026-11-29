@@ -148,3 +148,5 @@ jobs:
           git add public/internal-only/letterhead documents/openrockets-letterhead.md .github/workflows/rebuild-letterhead.yml
           git commit -m 'Fix OpenRockets letterhead ribbon assets'
           git push origin main
+
+# trigger
