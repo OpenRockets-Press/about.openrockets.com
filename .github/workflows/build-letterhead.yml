@@ -1,9 +1,8 @@
-name: Build OpenRockets letterhead files
-# one-shot letterhead builder
+name: Rebuild OpenRockets letterhead ribbon
 
 on:
   push:
-    branches: [main]
+    branches: [fix/letterhead-ribbon-2026-11-29]
     paths:
       - '.letterhead-source.jpg'
       - '.github/workflows/build-letterhead.yml'
@@ -16,17 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: fix/letterhead-ribbon-2026-11-29
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install document tooling
         run: pip install pillow reportlab python-docx
-      - name: Build blank letterhead
+      - name: Build letterhead ribbon files
         shell: bash
         run: |
           python <<'PY'
-          from PIL import Image, ImageFile
-          ImageFile.LOAD_TRUNCATED_IMAGES=True
+          from PIL import Image
           from reportlab.pdfgen import canvas
           from reportlab.lib.pagesizes import letter
           from reportlab.lib.utils import ImageReader
@@ -34,66 +34,65 @@ jobs:
           from docx.shared import Inches
           from docx.oxml import OxmlElement
           from zipfile import ZipFile, ZIP_DEFLATED
-          import os
+          import os, copy, textwrap
 
           out='public/internal-only/letterhead'
           os.makedirs(out,exist_ok=True)
 
-          # The temporary JPEG is a flattened capture of the exact page-1 header.
+          # This source is the actual top torn/ribbon letterhead, not a full blank sheet.
           src=Image.open('.letterhead-source.jpg').convert('RGB')
           header=src.resize((2550,1042),Image.Resampling.LANCZOS)
+
+          preview=f'{out}/openrockets-letterhead-preview.png'
+          header.save(preview,'PNG',optimize=True,dpi=(300,300))
+
+          # Full US-Letter raster for direct image printing/handwriting.
           page=Image.new('RGB',(2550,3300),'white')
           page.paste(header,(0,0))
-
           png=f'{out}/openrockets-letterhead-blank.png'
-          q=page.quantize(colors=256,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.FLOYDSTEINBERG)
-          q.save(png,'PNG',optimize=True,dpi=(300,300))
+          page.save(png,'PNG',optimize=True,dpi=(300,300))
 
-          # Print-ready US Letter PDF, flattened so no header element is editable.
+          # Print-ready flattened PDF.
           pdf=f'{out}/openrockets-letterhead-blank.pdf'
           c=canvas.Canvas(pdf,pagesize=letter,pageCompression=1)
           c.drawImage(ImageReader(png),0,0,width=612,height=792,preserveAspectRatio=False)
-          c.showPage()
-          c.save()
+          c.showPage(); c.save()
 
-          # DOCX is one US Letter page. The full-page raster is anchored in the header
-          # behind the page and the document is read-only protected.
+          # DOCX: the ribbon itself is a flattened image anchored in the header.
           doc=Document()
           sec=doc.sections[0]
           sec.page_width=Inches(8.5); sec.page_height=Inches(11)
-          sec.top_margin=sec.bottom_margin=sec.left_margin=sec.right_margin=Inches(0)
-          sec.header_distance=sec.footer_distance=Inches(0)
+          sec.left_margin=sec.right_margin=Inches(0.75)
+          sec.top_margin=Inches(3.55); sec.bottom_margin=Inches(0.75)
+          sec.header_distance=Inches(0)
+
           p=sec.header.paragraphs[0]
-          p.paragraph_format.space_before=0
-          p.paragraph_format.space_after=0
+          p.paragraph_format.space_before=0; p.paragraph_format.space_after=0
           r=p.add_run()
-          r.add_picture(png,width=Inches(8.5),height=Inches(11))
+          shape=r.add_picture(preview,width=Inches(8.5),height=Inches(1042/300))
 
-          drawing=r._r.xpath('./w:drawing')[0]
-          inline=drawing.xpath('./wp:inline')[0]
-          graphic=inline.xpath('./a:graphic')[0]
-          docPr=inline.xpath('./wp:docPr')[0]
-          inline.remove(graphic)
-
+          inline=shape._inline
+          graphic=copy.deepcopy(inline.graphic)
           anchor=OxmlElement('wp:anchor')
           for k,v in {'distT':'0','distB':'0','distL':'0','distR':'0','simplePos':'0','relativeHeight':'0','behindDoc':'1','locked':'1','layoutInCell':'1','allowOverlap':'1'}.items():
               anchor.set(k,v)
           simple=OxmlElement('wp:simplePos'); simple.set('x','0'); simple.set('y','0'); anchor.append(simple)
           ph=OxmlElement('wp:positionH'); ph.set('relativeFrom','page'); oh=OxmlElement('wp:posOffset'); oh.text='0'; ph.append(oh); anchor.append(ph)
           pv=OxmlElement('wp:positionV'); pv.set('relativeFrom','page'); ov=OxmlElement('wp:posOffset'); ov.text='0'; pv.append(ov); anchor.append(pv)
-          ex=OxmlElement('wp:extent'); ex.set('cx',str(int(8.5*914400))); ex.set('cy',str(int(11*914400))); anchor.append(ex)
+          ex=OxmlElement('wp:extent'); ex.set('cx',str(int(8.5*914400))); ex.set('cy',str(int((1042/300)*914400))); anchor.append(ex)
           ef=OxmlElement('wp:effectExtent')
           for s in ['l','t','r','b']: ef.set(s,'0')
           anchor.append(ef); anchor.append(OxmlElement('wp:wrapNone'))
-          dp=OxmlElement('wp:docPr'); dp.set('id',docPr.get('id') or '1'); dp.set('name','OpenRockets Letterhead Background'); dp.set('descr','Flattened OpenRockets letterhead image'); anchor.append(dp)
+          dp=OxmlElement('wp:docPr'); dp.set('id','1'); dp.set('name','OpenRockets Letterhead Ribbon'); dp.set('descr','Flattened OpenRockets torn-ribbon letterhead'); anchor.append(dp)
           cn=OxmlElement('wp:cNvGraphicFramePr'); lk=OxmlElement('a:graphicFrameLocks'); lk.set('noChangeAspect','1'); cn.append(lk); anchor.append(cn)
           anchor.append(graphic)
-          drawing.remove(inline); drawing.append(anchor)
+          drawing=inline.getparent(); drawing.remove(inline); drawing.append(anchor)
           doc.add_paragraph('')
 
           docx=f'{out}/openrockets-letterhead-blank.docx'
           doc.save(docx)
 
+          # Protect the document from ordinary editing; intended for printing/handwriting.
           with ZipFile(docx,'r') as zin:
               files={n:zin.read(n) for n in zin.namelist()}
           settings=files['word/settings.xml'].decode('utf-8')
@@ -108,25 +107,24 @@ jobs:
           md='''[interns-only]
           # OpenRockets Letterhead
 
-          Blank OpenRockets letterhead for printing and handwriting. The letterhead artwork is flattened so the header is not separately editable.
+          Official blank OpenRockets letterhead for printing and handwriting. The torn ribbon/banner below is the letterhead. It is flattened into the downloadable files so the artwork is not separately editable.
 
-          ![OpenRockets blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+          ![OpenRockets letterhead ribbon](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-preview.png)
 
           ## Downloads
 
           - [DOCX - protected blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.docx)
           - [PDF - print-ready blank letterhead](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.pdf)
-          - [PNG - blank letterhead image](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+          - [PNG - full US Letter blank sheet](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-blank.png)
+          - [PNG - letterhead ribbon preview](https://raw.githubusercontent.com/OpenRockets-Press/about.openrockets.com/main/public/internal-only/letterhead/openrockets-letterhead-preview.png)
 
-          The page size is US Letter (8.5 x 11 inches).
+          Page size: US Letter (8.5 x 11 inches).
           '''
-          # Strip workflow indentation while keeping Markdown line structure.
-          import textwrap
-          with open('documents/openrockets-letterhead.md','w',encoding='utf-8') as f:
-              f.write(textwrap.dedent(md))
+          with open('documents/openrockets-letterhead.md','w',encoding='utf-8') as fh:
+              fh.write(textwrap.dedent(md))
           PY
 
-      - name: Commit final letterhead files and remove one-shot builder
+      - name: Commit corrected files and remove one-shot builder
         shell: bash
         run: |
           set -euo pipefail
@@ -134,5 +132,5 @@ jobs:
           git config user.email 'rohandesilvahotmail@gmail.com'
           git rm .letterhead-source.jpg .github/workflows/build-letterhead.yml
           git add public/internal-only/letterhead documents/openrockets-letterhead.md
-          git commit -m 'Add protected OpenRockets letterhead downloads'
-          git push origin HEAD:main
+          git commit -m 'Fix OpenRockets letterhead ribbon files'
+          git push origin HEAD:fix/letterhead-ribbon-2026-11-29
