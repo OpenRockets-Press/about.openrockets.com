@@ -1,139 +1,60 @@
 [about-us]
 # Who we are
 
-[Meet the OpenRockets team](https://openrockets.com/team)
+Our Team: [OpenRockets.com/team](https://openrockets.com/team)
 
-OpenRockets is a teenager led research and public infrastructure organization focused on one problem that is still treated as a footnote almost everywhere else, the intellectual property of minors.
+## About OpenRockets
 
-We describe our mission as building the world's only organization dedicated end to end to minors' intellectual property. We believe minors are among the greatest inventors in the world, and that the systems around them should treat their work with the seriousness given to adult creators.
+OpenRockets is a global nonprofit service provider currently based in New York City, We help nonprofits and young creators bring their ideas to life through free infrastructure, useful technology, and a community that believes good work deserves the chance to grow.
 
-We are building what we believe can become the world's most complete public system for helping young creators publish, preserve, understand, license, recover, and keep control of what they make. That includes software, research, drawings, writing, books, 3D models, club projects, scientific artifacts, and forms of creative work that do not fit neatly into existing publishing systems.
+![ZeroProfit](https://github.com/user-attachments/assets/7d272ef1-dd42-478a-807e-35463dbb5634)
 
-Our ambition reaches millions of young creators and, across generations, potentially billions. We want a creation made by a child today to remain connected to its author, its history, its license, and the decisions made around it when that child becomes an adult.
+Our story began one weekend in Colombo. Four young people who had taken part in a Code Jam programming competition started a WhatsApp group so they could keep talking about technology, software, and what they might build together. Those conversations grew into a small project called Open Launch. It was an early experiment, and the name never quite captured what we hoped it could become. Before long, we called it OpenRockets.
 
-![OpenRockets MAPLE nano](/images/about/maple-nano-banner.png)
+Software was where we started, and it remains at the heart of what we do. Open source development, scientific curiosity, and a willingness to experiment continue to shape our projects. OpenRockets later operated as the OpenRockets Foundation in the Asia Pacific region and received fiscal sponsorship from The Hack Foundation in 2025. What started with four people has grown into a community that reaches across continents.
 
-## Our mission
+Today, more than seventy independent volunteers in countries around the world contribute to our work. We support nonprofits, community initiatives, and youth events with infrastructure, technical tools, publicity, security, and online safety resources. When funding allows, we also offer financial support. Our aim is to remove the obstacles that prevent small organizations from focusing on the people and causes they care about.
 
-We believe young people are capable of extraordinary invention when the friction around creating, publishing, and preserving their work is low.
+We believe that a nonprofit does not have to be large to make a difference. Paper for Water is one example that inspires us. What began as a small origami project by sisters Katherine and Isabelle Adams grew into an organization helping communities gain access to clean water. Katherine once described those early days in simple terms:
 
-Our mission is to reduce that friction.
+"We had no intention of starting a large nonprofit organization." (Katherine Adams, cofounder of Paper for Water, [interview](https://dfwchild.com/paper-for-water-dallas-origami-installation-galleria-dallas/))
 
-We want minors to have practical ways to keep a record of what they made, receive recognition for it, understand the rights connected to it, authorize appropriate uses, recover access when accounts or institutions change, and carry that history with them into adulthood.
+![imaeg](https://github.com/user-attachments/assets/204f64de-ca86-4896-a8c1-3d3486aa75ed)
 
-We believe reducing the friction of invention for young people can become part of the fight against poverty. A student should not need a wealthy family, a permanent school account, a private lawyer, or a professional publishing team before their work can be treated as real intellectual property.
+Protecting what people create is just as important to us as helping them create it. This is personal. One of our team members remembers making origami as a child, only to lose the photographs that recorded those creations years later. It is a small story, but it speaks to something larger. The work young people make can be meaningful, original, and worth preserving, even when there is no lasting place to keep it.
 
-Intellectual property created by minors should not be a footnote.
+That belief helped shape OpenRockets Press. We want young creators to have reliable ways to publish their code, research, art, and other original work while keeping their ownership and recognition. Above all, we want their creations to remain accessible to them as they grow into adulthood.
 
-## What we build
+We also build technology that makes the internet more useful and welcoming for young people. Interkid Browser and Interkid.org focus on a safer browsing experience, while projects such as Scienteen explore new ways to share research and creative ideas. Across all of these efforts, our purpose remains the same: to help good ideas endure and give the people behind them room to do more.
 
-### OpenRockets OpenSource
+## Our Mission
 
-OpenRockets OpenSource is the research and public development division behind OpenRockets MAPLE.
+We believe young people can create work of real value when they are trusted, encouraged, and given the right tools. We want OpenRockets to become a dependable part of the infrastructure behind organizations doing good, especially those whose ambitions are much bigger than their resources.
 
-Its work combines licensing research, public discussion, software, publishing infrastructure, preservation, identity, recovery, and practical tools for young creators.
+Our work brings together software, science, education, publishing, and nonprofit support. Through it all, we are guided by two commitments: helping nonprofits achieve more, and helping young creators protect and retain access to their intellectual property.
 
-The work is developed in public at [opensource.openrockets.com](https://opensource.openrockets.com).
+## ZeroProfit
 
-### OpenRockets Press
+[Learn more about ZeroProfit](https://zeroprofit.org)
 
-OpenRockets Press is our publishing infrastructure for young creators.
+ZeroProfit helps nonprofits establish a lasting digital presence. Our core infrastructure services for young creators and youth organizations are free. We may offer optional paid services to other organizations to help sustain our infrastructure, with any surplus directed back into our work or into charitable initiatives. Financial contributions to events, when available, are separate from access to our free services.
 
-It connects artifacts with public publication records and can attach the relevant OpenRockets MAPLE version to software releases. The system uses GitHub based storage so the publication record can stay connected to the stored artifact without forcing a small nonprofit to carry enormous storage costs.
+## Protecting Young Creators
 
-Press is designed to let student publishers, journals, clubs, research projects, competitions, and young creators share one submission infrastructure while keeping their own editorial identity.
+![e](https://github.com/user-attachments/assets/73491f2b-e228-46a8-bb63-6c9ab427b451)
 
-![OpenRockets Press interface](/images/about/press-interface.png)
+Young people should be able to take pride in what they create and continue to access that work years later. We want to make it easier for them to document their contributions, receive proper credit, and understand the rights attached to their creations.
 
-### OpenRockets Groups and Forums
+Through OpenRockets Press and our work on the Beaver, Kangaroo, and Hummingbird licenses, we are exploring better ways for young creators to publish, share, and preserve their software, research, and other original work. Protecting the intellectual property of minors is a central part of our mission.
 
-OpenRockets Groups and Forums is our public discussion and community layer.
+## Join Us
 
-It gives students, clubs, events, researchers, and young builders a place to discuss projects, publish artifacts, organize communities, and connect those artifacts with the wider OpenRockets publishing and licensing system.
+OpenRockets is built by volunteers from around the world. Whether you are a developer, designer, writer, researcher, educator, or simply curious about what we do, we would love to hear from you.
 
-![OpenRockets Groups and Forums](/images/about/groups-research.png)
-
-### ZeroProfit
-
-[ZeroProfit](https://zeroprofit.org) is our infrastructure program for college and pre college run nonprofits.
-
-It has provided services including domains, email, and web hosting so small organizations can spend more of their time on the work they exist to do.
-
-### OpenRockets MAPLE
-
-OpenRockets MAPLE stands for the Minor Authors' Public License for Expression.
-
-MAPLE is our attempt to connect a public license with the record, identity, preservation, recovery, and permission history that a young creator may need over time.
-
-[Read about OpenRockets MAPLE](/docs/about-us/openrockets-maple)
-
-### Research
-
-We build MAPLE through an open research cycle that includes discussion, public review, research releases, software implementation, and revision.
-
-[Read about our research](/docs/about-us/research)
-
-## The scale of the ambition
-
-We are not trying to build only another software license.
-
-We are trying to build continuity.
-
-A young creator should be able to return to something they made years earlier and still find the artifact, the name under which it was released, the exact license version that accompanied it, later permission records, and a path to recover the account or export the work.
-
-We are studying how that record can use creator identifiers, timestamps, file fingerprints, signed declarations, permission histories, and portable credentials.
-
-We are also building a physical entry point through OpenRockets MAPLE nano. The card is designed to connect a creator with the service and give communities a tangible way to introduce publishing and intellectual property preservation.
-
-Our longer term ambition extends beyond software. We want the same ideas to be useful for drawings, essays, poems, research, books, posters, 3D models, and the other things young people create.
-
-## Building in public
-
-OpenRockets began developing infrastructure through experiments in 2023 and 2024. Discovering Hack Club in 2024 was followed by fiscal sponsorship through the Hack Foundation. The organization has since expanded across software, publishing, nonprofit infrastructure, public communities, and MAPLE research.
-
-We publish working materials through OpenSource, release research through public repositories and research platforms, and invite criticism from creators, developers, educators, publishers, university researchers, and legal specialists.
-
-The point is not to hide unfinished work.
-
-The point is to make the work inspectable enough that somebody can challenge a clause, test a recovery path, question an assumption, or describe a situation we missed.
-
-## Public education and reach
-
-Research only matters if people can understand why it exists.
-
-OpenRockets MAPLE Nano Diaries is a public education project that uses simple characters and stories to make intellectual property preservation easier to discuss with younger audiences.
-
-![OpenRockets MAPLE Nano Diaries](/images/about/nano-diaries.png)
-
-As of November 2026, OpenRockets had been featured by publications including Linux Foundation LFX Insights, TechCity, GGNN, The Sunday Observer, The Daily News, and The Optimist News.
-
-![OpenRockets media recognition](/images/about/media-recognition.png)
-
-We are developing MAPLE nano distribution through hack clubs, youth organizations, schools, developer events, community gatherings, libraries, makerspaces, robotics groups, coding camps, student publications, and science fairs.
-
-## Sustainability and the future
-
-OpenRockets has to be able to keep promises that can last longer than a school year, an account, a device, or a volunteer term.
-
-Our longer term direction includes a public benefit company structure that can earn revenue and raise investment while advancing the mission. Revenue would support the people maintaining the service, infrastructure, preservation, research, and distribution.
-
-We are also developing institutional services around publishing, intellectual property workflows, education, and cloud integration.
-
-The goal is not growth for its own sake.
-
-The goal is to make the commitments behind the system durable.
-
-## Join us
-
-OpenRockets is built by young people and collaborators around the world.
-
-We welcome creators, developers, researchers, educators, legal specialists, publishers, youth organizations, and industry partners who want to examine the work, pilot it, challenge it, or help make it real.
-
-Our ambition is intentionally large because the problem is large.
-
-Help us save the mind of a giant.
+We care more about curiosity, collaboration, and thoughtful ideas than formal applications. Sometimes a conversation starts with a project. Sometimes it starts with a game of chess. We also welcome experienced adults who can help with guidance, governance, and long term planning as our community grows.
 
 ## Contact
 
 * General inquiries: **[team@openrockets.com](mailto:team@openrockets.com)**
-* OpenSource and research: **[opensource@openrockets.com](mailto:opensource@openrockets.com)**
+* Press and Magazine: **[press@openrockets.com](mailto:press@openrockets.com)**
+* Other inquiries: **[team@openrockets.com](mailto:team@openrockets.com)**
