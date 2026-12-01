@@ -5,6 +5,8 @@
 
 OpenRockets is a teenager led research and public infrastructure organization focused on one problem that is still treated as a footnote almost everywhere else, the intellectual property of minors.
 
+We describe our mission as building the world's only organization dedicated end to end to minors' intellectual property. We believe minors are among the greatest inventors in the world, and that the systems around them should treat their work with the seriousness given to adult creators.
+
 We are building what we believe can become the world's most complete public system for helping young creators publish, preserve, understand, license, recover, and keep control of what they make. That includes software, research, drawings, writing, books, 3D models, club projects, scientific artifacts, and forms of creative work that do not fit neatly into existing publishing systems.
 
 Our ambition reaches millions of young creators and, across generations, potentially billions. We want a creation made by a child today to remain connected to its author, its history, its license, and the decisions made around it when that child becomes an adult.
