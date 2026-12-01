@@ -133,6 +133,8 @@ The ambition reaches millions of young creators and, across generations, potenti
 
 That scale requires more than software.
 
+We are a teenager run research effort taking on a problem that is usually left to much larger technology companies, institutions, and legal systems. We treat that mismatch in scale as a reason to build in public, invite criticism, and keep the work practical.
+
 It requires research, printing, delivery, community partners, infrastructure, preservation, and an organization capable of maintaining long term commitments.
 
 The longer term direction described in the research paper includes a public benefit company structure that could raise investment and earn revenue while advancing the mission.
