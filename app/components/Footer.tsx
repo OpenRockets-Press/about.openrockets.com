@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex flex-col items-start gap-3 mb-6">
           <img src="https://openrockets.com/v/openrockets.png" alt="OpenRockets Logo" className="w-[120px] invert" />
           <p className="text-sm font-medium tracking-tight font-sans max-w-lg mt-2">
-            OpenRockets Inc. is an infrastructure service provider for nonprofits run by exceptional minors and teenagers worldwide.
+            OpenRockets is an infrastructure service provider for nonprofits run by exceptional minors and teenagers worldwide.
           </p>
         </div>
         <div className="mb-6">
@@ -34,7 +34,7 @@ export function Footer() {
         </div>
         <div className="pt-6 w-full text-black text-sm font-medium">
           <p>Contact 24/7: team@openrockets.com / +1 (646) 820-7984 (NYC)</p>
-          <p>© & (TM) 2022-2026 OpenRockets Incorporated. All Rights Reserved.</p>
+          <p>© & (TM) 2022-2026 OpenRockets. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
