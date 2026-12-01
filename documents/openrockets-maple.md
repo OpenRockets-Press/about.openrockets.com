@@ -91,6 +91,8 @@ An SPDX identifier would make it easier for third party platforms to recognize M
 
 Our ambition is that a teenager creating a repository can eventually find MAPLE beside the established licenses already offered by major software platforms.
 
+Our most ambitious goal is for MAPLE to become a broadly standardized intellectual property continuity license designed around minors, then grow beyond software into other forms of creative work.
+
 ![SPDX standardization path](/images/about/spdx-path.png)
 
 ## Beyond software
