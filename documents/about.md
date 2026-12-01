@@ -42,6 +42,6 @@ OpenRockets Press also supports Creative Commons Attribution 4.0, the license ma
 Thank you.
 
 Ryan Chan
-Management Team, OpenRockets Inc.
+Management Team, OpenRockets
 ryan@openrockets.com
 
