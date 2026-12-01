@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex flex-col items-start gap-3 mb-6">
           <img src="https://openrockets.com/v/openrockets.png" alt="OpenRockets Logo" className="w-[120px] invert" />
           <p className="text-sm font-medium tracking-tight font-sans max-w-lg mt-2">
-            OpenRockets Inc. is an infrastructure service provider for nonprofits run by exceptional minors and teenagers worldwide.
+            OpenRockets is a teenager led research and public infrastructure organization focused on minors' intellectual property.
           </p>
         </div>
         <div className="mb-6">
