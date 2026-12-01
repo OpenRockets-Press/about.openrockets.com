@@ -13,7 +13,7 @@ For inquiries related to the press, contact: press@openrockets.com
 1. [Publish your artefact](https://press.openrockets.com/publish)
 2. [Publishing Books with OpenRockets Press (free)](https://press.openrockets.com/books)
 3. [List of Publishers available on OpenRockets Press](https://press.openrockets.com/publishers)
-4. [About OpenRockets Inc.](https://about.openrockets.com/docs/about-us/who-we-are)
+4. [About OpenRockets](https://about.openrockets.com/docs/about-us/who-we-are)
 5. [Submit to OpenRockets Magazine](https://magazine.openrockets.com)
 6. [What is an Artifact and how it should be (file types, etc.) ](https://about.openrockets.com/docs/press/artifacts)
 
@@ -42,12 +42,12 @@ The platform's goal is to bring together work created by young people that is ot
 1. [Publish your artefact](https://press.openrockets.com/publish)
 2. [Publishing Books with OpenRockets Press (free)](https://press.openrockets.com/books)
 3. [List of Publishers available on OpenRockets Press](https://press.openrockets.com/publishers)
-4. [About OpenRockets Inc.](https://about.openrockets.com/docs/about-us/who-we-are)
+4. [About OpenRockets](https://about.openrockets.com/docs/about-us/who-we-are)
 5. [Submit to OpenRockets Magazine](https://magazine.openrockets.com)
 6. [What is an Artifact and how it should be (file types, etc.) ](https://about.openrockets.com/docs/press/artifacts)
 
 
 Ryan Chan
 United States Rep, Management Team
-OpenRockets Inc.
+OpenRockets
 press@openrockets.com
